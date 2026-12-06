@@ -1,0 +1,5 @@
+[
+  "tests/test_outputs.py::test_option_envvar_delimiter_multiple",
+  "tests/test_outputs.py::test_option_envvar_delimiter_nargs",
+  "tests/test_outputs.py::test_option_envvar_delimiter_spaces_preserved"
+]

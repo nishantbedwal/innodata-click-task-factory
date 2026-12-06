@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "innodata/click-envvar-prefix-group"
+version = "1.0.0"
+description = "Add inherit_envvar_prefix to click.Context.__init__ and support inheriting auto_envvar_prefix across sub-contexts when enabled."
+authors = [{ name = "Innodata Track1 Factory" }]
+keywords = ["python", "cli", "click", "feature-development"]
+
+[metadata]
+repository = "https://github.com/pallets/click.git"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+license = "BSD-3-Clause"
+domain = "Context configuration & environment variable inheritance"
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "shared"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

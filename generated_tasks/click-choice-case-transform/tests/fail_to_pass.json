@@ -1,0 +1,6 @@
+[
+  "/tests/test_outputs.py::test_choice_normalize_lower",
+  "/tests/test_outputs.py::test_choice_normalize_upper",
+  "/tests/test_outputs.py::test_choice_normalize_callable",
+  "/tests/test_outputs.py::test_choice_normalize_error_message"
+]

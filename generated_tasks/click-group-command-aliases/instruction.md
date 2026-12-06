@@ -1,0 +1,4 @@
+Implement command aliases in `click`: 
+1. Add `aliases: cabc.Sequence[str] | None = None` to `Command.__init__`, storing it as `self.aliases = list(aliases) if aliases else []` (and update type annotations accordingly). Also ensure the `@command` and `@group` decorators / kwargs properly support passing `aliases` down to `Command.__init__`.
+2. In `Group`, store and lookup command aliases in `add_command` and `get_command` so invoking or resolving any alias correctly returns the underlying registered `Command`. Ensure `Group.format_commands` correctly includes command aliases (e.g. formatting them alongside the primary command name or appropriately displaying them as required by Click's help formatting).
+3. Ensure existing tests continue to pass and new tests cover alias resolution, help output display, and decorator integration.

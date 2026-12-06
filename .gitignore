@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.idea/
+repo_click/
+validation_logs/
+.env
+.bashrc
+sample-task/
+solution_deck.html
+.venv/
+
+jobs/

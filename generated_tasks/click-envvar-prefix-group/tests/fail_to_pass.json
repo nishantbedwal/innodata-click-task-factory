@@ -1,0 +1,5 @@
+[
+  "tests/test_outputs.py::test_inherit_envvar_prefix_default",
+  "tests/test_outputs.py::test_inherit_envvar_prefix_disabled",
+  "tests/test_outputs.py::test_explicit_auto_envvar_prefix_overrides_inheritance"
+]

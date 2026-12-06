@@ -1,0 +1,4 @@
+[
+  "tests/test_outputs.py::test_command_aliases",
+  "tests/test_outputs.py::test_command_aliases_help"
+]

@@ -1,0 +1,6 @@
+[
+  "tests/test_outputs.py::test_echo_json_basic",
+  "tests/test_outputs.py::test_echo_json_sort_keys",
+  "tests/test_outputs.py::test_echo_json_err",
+  "tests/test_outputs.py::test_echo_json_custom_indent"
+]
